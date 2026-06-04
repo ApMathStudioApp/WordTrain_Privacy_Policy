@@ -1,4 +1,4 @@
-# 🔒 Privacy Policy — Word Train
+# 🔒 Privacy Policy — Praiz Innovations developed apps
 
 > **Developer:** Praiz Innovations
 > **Last Updated:** April 10, 2026
